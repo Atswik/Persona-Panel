@@ -2,7 +2,12 @@
 
 Stress-test your startup idea against a focus group of opinionated AI personas.
 
-Pitch an idea once, pick a panel, and get instant reactions — each persona responds in their own voice with an emoji gut-reaction (👍 ❤️ 🤔 👎 😡) and a short, in-character comment. It's like running your idea past the people who'd actually make or break it, instead of getting one bland, agreeable AI answer.
+Pitch an idea once, pick a panel, and get instant reactions. Each persona responds in their own voice with an emoji gut-reaction and a short, in-character comment. It's like running your idea past the people who'd actually make or break it, instead of getting one bland, agreeable AI answer.
+
+<div align="center">
+    <img width="600" alt="persona-panel" src="https://github.com/user-attachments/assets/da4421cd-2c55-4060-b916-9405739fca97" />
+    <p>Persona Panel</p>
+</div>
 
 ## Why
 
@@ -76,9 +81,8 @@ src/
     └── reactions.ts         # Reaction set + display metadata
 ```
 
-<!-- ## A note on how this was built
-
-This project is **entirely vibecoded** - every line of it was written through conversational, AI-assisted development rather than hand-authored. The UI, the API route, the persona definitions, and even this README were produced by describing intent in plain language and iterating on the results. The persona design in particular went through many rounds of back-and-forth tuning (balancing reaction diversity without baking in bias) entirely through conversation. Treat it as a vibecoded experiment, not battle-tested production code. -->
-
-> [!NOTE]
-> This project is **entirely vibecoded** - every line of it was written through conversational, AI-assisted development rather than hand-authored. The UI, the API route, the persona definitions, and even this README were produced by describing intent in plain language and iterating on the results. The persona design in particular went through many rounds of back-and-forth tuning (balancing reaction diversity without baking in bias) entirely through conversation. Treat it as a vibecoded experiment, not battle-tested production code.
+## A note on how this was built
+This project is **entirely vibecoded** - every line of it was written through conversational, AI-assisted development rather than hand-authored.
+The UI, the API route, the persona definitions, and even this README were produced by describing intent in plain language and iterating on the results.
+The persona design in particular went through many rounds of back-and-forth tuning (balancing reaction diversity without baking in bias) entirely through conversation.
+Treat it as a vibecoded experiment, not battle-tested production code.
