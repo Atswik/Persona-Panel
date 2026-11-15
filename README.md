@@ -82,7 +82,6 @@ src/
 ```
 
 ## A note on how this was built
-This project is **entirely vibecoded** - every line of it was written through conversational, AI-assisted development rather than hand-authored.
-The UI, the API route, the persona definitions, and even this README were produced by describing intent in plain language and iterating on the results.
+This project is **entirely vibecoded** - every line of it as part of a vibe-coding lab hackathon.
+
 The persona design in particular went through many rounds of back-and-forth tuning (balancing reaction diversity without baking in bias) entirely through conversation.
-Treat it as a vibecoded experiment, not battle-tested production code.
